@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="90" viewBox="0 0 860 90" role="img" aria-label="thanks for stopping by."><title>thanks for stopping by.</title>
+<style>
+  .tw { transform-box: fill-box; transform-origin: center; animation: tw 3.2s ease-in-out infinite; }
+  .tw.d1 { animation-delay: .8s; } .tw.d2 { animation-delay: 1.6s; } .tw.d3 { animation-delay: 2.4s; }
+  .fl { transform-box: fill-box; transform-origin: center; animation: fl 6s ease-in-out infinite; }
+  @keyframes tw { 0%,100% { opacity: .35; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.05); } }
+  @keyframes fl { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-4px) rotate(12deg); } }
+  @media (prefers-reduced-motion: reduce) { .tw, .fl { animation: none; } }
+</style>
+
+<path class="tw d1" d="M250,32 Q250,40 258,40 Q250,40 250,48 Q250,40 242,40 Q250,40 250,32 Z" fill="#e0a6d5"/>
+<g class="fl"><circle cx="612.0" cy="31.0" r="5.6" fill="#7a5a9e"/><circle cx="620.5" cy="37.2" r="5.6" fill="#7a5a9e"/><circle cx="617.3" cy="47.3" r="5.6" fill="#7a5a9e"/><circle cx="606.7" cy="47.3" r="5.6" fill="#7a5a9e"/><circle cx="603.5" cy="37.2" r="5.6" fill="#7a5a9e"/><circle cx="612" cy="40" r="3.8" fill="#e0a6d5"/></g>
+<text x="430.0" y="42" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'DejaVu Serif', serif" font-size="22" font-weight="400" fill="#f6e6f3" text-anchor="middle" font-style="italic">thanks for stopping by.</text>
+<text x="430.0" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13" font-weight="400" fill="#c9b3d6" text-anchor="middle">come say hi, I really do read my messages</text>
+</svg>

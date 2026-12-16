@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="40" viewBox="0 0 860 40" role="img" aria-label=""><title></title>
+<style>
+  .tw { transform-box: fill-box; transform-origin: center; animation: tw 3.2s ease-in-out infinite; }
+  .tw.d1 { animation-delay: .8s; } .tw.d2 { animation-delay: 1.6s; } .tw.d3 { animation-delay: 2.4s; }
+  .fl { transform-box: fill-box; transform-origin: center; animation: fl 6s ease-in-out infinite; }
+  @keyframes tw { 0%,100% { opacity: .35; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.05); } }
+  @keyframes fl { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-4px) rotate(12deg); } }
+  @media (prefers-reduced-motion: reduce) { .tw, .fl { animation: none; } }
+</style>
+
+<line x1="40" y1="20" x2="390" y2="20" stroke="#4a3a6b" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+<line x1="470" y1="20" x2="820" y2="20" stroke="#4a3a6b" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path class="tw d1" d="M408,13 Q408,20 415,20 Q408,20 408,27 Q408,20 401,20 Q408,20 408,13 Z" fill="#e0a6d5"/>
+<g class="fl"><circle cx="430.0" cy="11.0" r="5.6" fill="#7a5a9e"/><circle cx="438.6" cy="17.2" r="5.6" fill="#7a5a9e"/><circle cx="435.3" cy="27.3" r="5.6" fill="#7a5a9e"/><circle cx="424.7" cy="27.3" r="5.6" fill="#7a5a9e"/><circle cx="421.4" cy="17.2" r="5.6" fill="#7a5a9e"/><circle cx="430" cy="20" r="3.8" fill="#e0a6d5"/></g>
+<path class="tw d3" d="M452,13 Q452,20 459,20 Q452,20 452,27 Q452,20 445,20 Q452,20 452,13 Z" fill="#e0a6d5"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="210" viewBox="0 0 860 210" role="img" aria-label="hi, nice to meet you. I build mobile apps and small AI tools."><title>hi, nice to meet you. I build mobile apps and small AI tools.</title>
+<style>
+  .tw { transform-box: fill-box; transform-origin: center; animation: tw 3.2s ease-in-out infinite; }
+  .tw.d1 { animation-delay: .8s; } .tw.d2 { animation-delay: 1.6s; } .tw.d3 { animation-delay: 2.4s; }
+  .fl { transform-box: fill-box; transform-origin: center; animation: fl 6s ease-in-out infinite; }
+  @keyframes tw { 0%,100% { opacity: .35; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.05); } }
+  @keyframes fl { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-4px) rotate(12deg); } }
+  @media (prefers-reduced-motion: reduce) { .tw, .fl { animation: none; } }
+</style>
+
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#1d1a33"/><stop offset="1" stop-color="#2a2247"/>
+</linearGradient></defs>
+<rect x="1" y="1" width="858" height="208" rx="28" fill="url(#g)" stroke="#4a3a6b" stroke-width="2"/>
+<path class="tw" d="M64,39 Q64,52 77,52 Q64,52 64,65 Q64,52 51,52 Q64,52 64,39 Z" fill="#e0a6d5"/>
+<path class="tw d2" d="M92,75 Q92,82 99,82 Q92,82 92,89 Q92,82 85,82 Q92,82 92,75 Z" fill="#e0a6d5"/>
+<path class="tw d1" d="M800,148 Q800,160 812,160 Q800,160 800,172 Q800,160 788,160 Q800,160 800,148 Z" fill="#e0a6d5"/>
+<path class="tw d3" d="M770,180 Q770,186 776,186 Q770,186 770,192 Q770,186 764,186 Q770,186 770,180 Z" fill="#e0a6d5"/>
+<g class="fl"><circle cx="790.0" cy="39.0" r="6.8" fill="#7a5a9e"/><circle cx="800.5" cy="46.6" r="6.8" fill="#7a5a9e"/><circle cx="796.5" cy="58.9" r="6.8" fill="#7a5a9e"/><circle cx="783.5" cy="58.9" r="6.8" fill="#7a5a9e"/><circle cx="779.5" cy="46.6" r="6.8" fill="#7a5a9e"/><circle cx="790" cy="50" r="4.6" fill="#e0a6d5"/></g>
+<g class="fl"><circle cx="70.0" cy="158.0" r="5.0" fill="#7a5a9e"/><circle cx="77.6" cy="163.5" r="5.0" fill="#7a5a9e"/><circle cx="74.7" cy="172.5" r="5.0" fill="#7a5a9e"/><circle cx="65.3" cy="172.5" r="5.0" fill="#7a5a9e"/><circle cx="62.4" cy="163.5" r="5.0" fill="#7a5a9e"/><circle cx="70" cy="166" r="3.4" fill="#e0a6d5"/></g>
+<text x="430.0" y="82" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'DejaVu Serif', serif" font-size="40" font-weight="400" fill="#f6e6f3" text-anchor="middle" font-style="italic">hi, nice to meet you.</text>
+<text x="430.0" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="400" fill="#c9b3d6" text-anchor="middle">I build mobile apps and small AI tools,</text>
+<text x="430.0" y="151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="400" fill="#c9b3d6" text-anchor="middle">and I try hard to make them feel kind to use.</text>
+<text x="430.0" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12" font-weight="600" fill="#e0a6d5" text-anchor="middle" letter-spacing="2">FLUTTER  ·  REACT  ·  A LOT OF POSTGRES  ·  ESKİŞEHİR</text>
+</svg>

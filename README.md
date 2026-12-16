@@ -69,3 +69,56 @@ practice site with word games I made for our club.
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
   <img src="assets/divider-light.svg" alt="" width="100%">
 </picture>
+
+### what I reach for
+
+**Most days**
+<br>
+![Flutter](https://img.shields.io/badge/Flutter-5e1a33?style=flat-square&logo=flutter&logoColor=f8d3d6)
+![Dart](https://img.shields.io/badge/Dart-5e1a33?style=flat-square&logo=dart&logoColor=f8d3d6)
+![TypeScript](https://img.shields.io/badge/TypeScript-5e1a33?style=flat-square&logo=typescript&logoColor=f8d3d6)
+![React](https://img.shields.io/badge/React-5e1a33?style=flat-square&logo=react&logoColor=f8d3d6)
+![Next.js](https://img.shields.io/badge/Next.js-5e1a33?style=flat-square&logo=nextdotjs&logoColor=f8d3d6)
+![Figma](https://img.shields.io/badge/Figma-5e1a33?style=flat-square&logo=figma&logoColor=f8d3d6)
+
+**Behind the scenes**
+<br>
+![Supabase](https://img.shields.io/badge/Supabase-8a4a5e?style=flat-square&logo=supabase&logoColor=f8d3d6)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8a4a5e?style=flat-square&logo=postgresql&logoColor=f8d3d6)
+![Python](https://img.shields.io/badge/Python-8a4a5e?style=flat-square&logo=python&logoColor=f8d3d6)
+![FastAPI](https://img.shields.io/badge/FastAPI-8a4a5e?style=flat-square&logo=fastapi&logoColor=f8d3d6)
+![.NET](https://img.shields.io/badge/.NET-8a4a5e?style=flat-square&logo=dotnet&logoColor=f8d3d6)
+![Docker](https://img.shields.io/badge/Docker-8a4a5e?style=flat-square&logo=docker&logoColor=f8d3d6)
+![Vercel](https://img.shields.io/badge/Vercel-8a4a5e?style=flat-square&logo=vercel&logoColor=f8d3d6)
+
+**For the AI bits**
+<br>
+![Gemini](https://img.shields.io/badge/Gemini-c0697d?style=flat-square&logo=googlegemini&logoColor=fff6f2)
+![pgvector](https://img.shields.io/badge/pgvector-c0697d?style=flat-square&logo=postgresql&logoColor=fff6f2)
+![Zod](https://img.shields.io/badge/Zod-c0697d?style=flat-square&logo=zod&logoColor=fff6f2)
+![pytest](https://img.shields.io/badge/pytest-c0697d?style=flat-square&logo=pytest&logoColor=fff6f2)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
+
+### say hi
+
+I'm happy to talk about Flutter, RAG evals, accessible UI or anything you're building. The site is the
+easiest way to find everything, and email is the fastest way to reach me.
+
+[leylammdva.com](https://leylammdva.com) &nbsp;·&nbsp;
+[info@leylammdva.com](mailto:info@leylammdva.com) &nbsp;·&nbsp;
+[LinkedIn](https://linkedin.com/in/lmmmdva) &nbsp;·&nbsp;
+[Instagram](https://instagram.com/leeylammdva) &nbsp;·&nbsp;
+[CodePen](https://codepen.io/Leyla-Mmdva)
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="thanks for stopping by." width="100%">
+</picture>
+</div>
+
+<!-- The SVGs in assets/ come from scripts/build_assets.py. Edit the text there and run it again. -->

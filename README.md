@@ -1,46 +1,124 @@
-# Hey, I'm Leyla 
+<div align="center">
 
-Math & Computer Science student at **ESOGU** (Turkey), building full-stack web and mobile products —
-lately with a focus on **retrieval-augmented AI** and **Flutter apps**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+  <img src="assets/logo-light.png" alt="A drawing of me, winking, above the word Leyla" width="300">
+</picture>
 
--  Currently building **Dayanak**, a source-citing legal assistant (RAG + measurable evaluation)
--  Shipping **MatrInk**, a Flutter + Supabase app with AI handwriting analysis
--  Mentor of a *Frontend Web Development* class
--  Speaks Azerbaijani (native), Turkish, English and Russian
+<br>
 
-##  Featured projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg">
+  <img src="assets/hello-light.svg" alt="hi, nice to meet you. I build mobile apps and small AI tools, and I try hard to make them feel kind to use." width="100%">
+</picture>
 
-| Project | What it is | Stack |
-|---|---|---|
-| **Dayanak** | Legal-text assistant that answers with cited articles. Article-level vector search, hybrid search (BM25 + vector) benchmarked, eval suite to measure every change. | Python · FastAPI · PostgreSQL / pgvector · bge-m3 · Next.js |
-| **[MatrInk](https://matrink.vercel.app)** | Mobile app combining a destiny-matrix calculator with handwriting analysis via Gemini Vision. Auth, paywall, Edge Functions, unit-tested core engine. | Flutter · Dart · Supabase · Edge Functions |
-| **[Portfolio & blog](https://github.com/leimmdva/portfolio)** | Personal site with a built-in admin panel for posts, notes and projects; 5 languages, light/dark theme. | React · Vite · Firebase · EmailJS |
+</div>
 
-## 🛠 Tech stack
+### a little about me
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-<br/>
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-<br/>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+I'm Leyla. I study Mathematics and Computer Science at ESOGÜ in Eskişehir, and most of my
+days go into building things I'd want to use myself. Right now that's mostly Flutter apps
+with a Supabase backend, and small AI tools that have to show their work instead of just
+sounding confident.
 
-## Find me
+I care a lot about the boring parts that make software feel good: clear error messages,
+a dyslexia-friendly font option, tests that actually catch something, and a number I can
+point to when I say "it got better".
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/lmmmdva)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:lmmdva6@gmail.com)
-[![CodePen](https://img.shields.io/badge/CodePen-000000?style=flat-square&logo=codepen&logoColor=white)](https://codepen.io/Leyla-Mmdva)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/leyla-mmdva)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/leeylammdva)
+When I'm not coding I'm helping run [MACS](https://github.com/leimmdva/macsclub), our
+university's math and computer science club, where I'm vice president this year. I speak
+Azerbaijani, Turkish, English and Russian, and I'm slowly adding German.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
+
+### things I'm making
+
+<p align="center">
+  <a href="https://matrink.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-matrink-dark.svg">
+      <img src="assets/card-matrink-light.svg" alt="MatrInk: a Flutter app that reads your handwriting with Gemini, next to your destiny matrix." width="49%">
+    </picture>
+  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-dayanak-dark.svg">
+    <img src="assets/card-dayanak-light.svg" alt="Dayanak: a RAG assistant for Turkish labor and data law that cites the exact article." width="49%">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-proofpay-dark.svg">
+    <img src="assets/card-proofpay-light.svg" alt="ProofPay: an AI agent that releases a cleaner's PayPal payment once photos prove the work is done." width="49%">
+  </picture>
+  <a href="https://github.com/leimmdva/portfolio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg">
+      <img src="assets/card-portfolio-light.svg" alt="leylammdva.com: my portfolio, pre-rendered React with a small .NET API." width="49%">
+    </picture>
+  </a>
+</p>
+
+A few smaller ones I still like: [Night Shift](https://github.com/leimmdva/night-shift), a
+Halloween hackathon build, and [MACS English](https://macs-english.vercel.app), a
+practice site with word games I made for our club.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
+
+### what I reach for
+
+**Most days**
+<br>
+![Flutter](https://img.shields.io/badge/Flutter-5e1a33?style=flat-square&logo=flutter&logoColor=f8d3d6)
+![Dart](https://img.shields.io/badge/Dart-5e1a33?style=flat-square&logo=dart&logoColor=f8d3d6)
+![TypeScript](https://img.shields.io/badge/TypeScript-5e1a33?style=flat-square&logo=typescript&logoColor=f8d3d6)
+![React](https://img.shields.io/badge/React-5e1a33?style=flat-square&logo=react&logoColor=f8d3d6)
+![Next.js](https://img.shields.io/badge/Next.js-5e1a33?style=flat-square&logo=nextdotjs&logoColor=f8d3d6)
+![Figma](https://img.shields.io/badge/Figma-5e1a33?style=flat-square&logo=figma&logoColor=f8d3d6)
+
+**Behind the scenes**
+<br>
+![Supabase](https://img.shields.io/badge/Supabase-8a4a5e?style=flat-square&logo=supabase&logoColor=f8d3d6)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8a4a5e?style=flat-square&logo=postgresql&logoColor=f8d3d6)
+![Python](https://img.shields.io/badge/Python-8a4a5e?style=flat-square&logo=python&logoColor=f8d3d6)
+![FastAPI](https://img.shields.io/badge/FastAPI-8a4a5e?style=flat-square&logo=fastapi&logoColor=f8d3d6)
+![.NET](https://img.shields.io/badge/.NET-8a4a5e?style=flat-square&logo=dotnet&logoColor=f8d3d6)
+![Docker](https://img.shields.io/badge/Docker-8a4a5e?style=flat-square&logo=docker&logoColor=f8d3d6)
+![Vercel](https://img.shields.io/badge/Vercel-8a4a5e?style=flat-square&logo=vercel&logoColor=f8d3d6)
+
+**For the AI bits**
+<br>
+![Gemini](https://img.shields.io/badge/Gemini-c0697d?style=flat-square&logo=googlegemini&logoColor=fff6f2)
+![pgvector](https://img.shields.io/badge/pgvector-c0697d?style=flat-square&logo=postgresql&logoColor=fff6f2)
+![Zod](https://img.shields.io/badge/Zod-c0697d?style=flat-square&logo=zod&logoColor=fff6f2)
+![pytest](https://img.shields.io/badge/pytest-c0697d?style=flat-square&logo=pytest&logoColor=fff6f2)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
+
+### say hi
+
+I'm happy to talk about Flutter, RAG evals, accessible UI or anything you're building. The site is the
+easiest way to find everything, and email is the fastest way to reach me.
+
+[leylammdva.com](https://leylammdva.com) &nbsp;·&nbsp;
+[info@leylammdva.com](mailto:info@leylammdva.com) &nbsp;·&nbsp;
+[LinkedIn](https://linkedin.com/in/lmmmdva) &nbsp;·&nbsp;
+[Instagram](https://instagram.com/leeylammdva) &nbsp;·&nbsp;
+[CodePen](https://codepen.io/Leyla-Mmdva)
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="thanks for stopping by." width="100%">
+</picture>
+</div>
+
+<!-- The SVGs in assets/ come from scripts/build_assets.py. Edit the text there and run it again. -->
